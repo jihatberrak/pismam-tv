@@ -1,0 +1,21 @@
+# Derleme çıktıları
+build/
+app/build/
+.gradle/
+.kotlin/
+
+# Yerel ayarlar (Android SDK yolu)
+local.properties
+
+# Derlenmiş paketler (sürüm olarak GitHub Releases'e yüklenir)
+*.apk
+*.aab
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Sistem dosyaları
+.DS_Store
+Thumbs.db
